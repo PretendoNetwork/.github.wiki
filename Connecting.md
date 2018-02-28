@@ -4,7 +4,6 @@
 - [NodeJS](https://nodejs.org/en/)
 - [Fiddler](https://www.telerik.com/fiddler)
 - [Python](https://python.org)
-- [This repo](https://github.com/PretendoNetwork/Pretendo/archive/master.zip) (or just clone it)
 - Homebrew on either your [WiiU](https://wiiu.hacks.guide) or [3DS](https://3ds.hacks.guide)
 - [This set of patches for the 3DS](https://mega.nz/#!UuxnxIKK!vRCKoU88RUu7uqvTXFNErWOoccxvN7kskaQAoMZ-00w)
 
