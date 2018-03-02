@@ -7,7 +7,7 @@
 - Homebrew on either your [WiiU](https://wiiu.hacks.guide) or [3DS](https://3ds.hacks.guide)
 - [This set of patches for the 3DS](https://mega.nz/#!UuxnxIKK!vRCKoU88RUu7uqvTXFNErWOoccxvN7kskaQAoMZ-00w)
 
-### Setup (Computah):
+### Setup (Computer):
 1. In Fiddler, open `Tools > Options`
 2. In the `HTTPS` tab turn on HTTPS Connects
 3. Enable HTTPS decrypting
